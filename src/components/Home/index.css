@@ -1,0 +1,145 @@
+.home-container {
+  position: relative;
+  padding: 80px 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #abdee5, #64a7e1);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+.hero-section {
+  max-width: 700px;
+  margin-bottom: 60px;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #42d6f0, #1e17e3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  color: #e0e7ff;
+  font-weight: bold;
+}
+
+/* Hero Button */
+.hero-button {
+  background: linear-gradient(90deg, #c45ac8, #da30b5);
+  color: #ffffff;
+  border: none;
+  padding: 16px 36px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero-button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* Features Section */
+.features-section {
+  width: 100%;
+  max-width: 960px;
+}
+
+.features-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #f0ebec;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px 16px;
+  transition: all 0.3s ease;
+  cursor: default;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.feature-text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Decorative Circles */
+.decor-circle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.2;
+}
+
+.circle1 {
+  width: 300px;
+  height: 300px;
+  background: #facc15;
+  top: -100px;
+  left: -100px;
+}
+
+.circle2 {
+  width: 200px;
+  height: 200px;
+  background: #22c55e;
+  bottom: -50px;
+  right: -50px;
+}
+
+.circle3 {
+  width: 250px;
+  height: 250px;
+  background: #14b8a6;
+  top: 150px;
+  right: -120px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 42px;
+  }
+  .features-title {
+    font-size: 24px;
+  }
+  .features-grid {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,13 @@
+.notes-list {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .notes-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

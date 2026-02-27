@@ -1,0 +1,59 @@
+.notes-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+  color: #2c09f4;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.search-title {
+  margin-top: 40px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 25px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s ease;
+  font-family: 'Roboto';
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.loading-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-notes-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.no-notes-image {
+  width: 250px;
+  margin-bottom: 16px;
+  opacity: 0.8;
+}
+
+.no-notes-message {
+  font-size: 20px;
+  color: #3f84ec;
+  font-weight: bold;
+  font-family: 'Roboto';
+}

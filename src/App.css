@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  background-color: #f8fafc;
+}
+
+.app-container {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
