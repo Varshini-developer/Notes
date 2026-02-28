@@ -4,7 +4,7 @@ import NoteInput from '../NoteInput'
 import NoteList from '../NoteList'
 import './index.css'
 
-const API_URL = 'https://6999653b9a9ce1d259f1bf8a.mockapi.io/notes'
+const API_URL = import.meta.env.VITE_API_URL
 
 const Notes = () => {
   const [notesList, setNotesList] = useState([])
